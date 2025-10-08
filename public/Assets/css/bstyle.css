@@ -1,0 +1,48 @@
+/* transaksi melayang */
+   .act-btn{
+      background:green;
+      display: block;
+      width: 50px;
+      height: 50px;
+      line-height: 50px;
+      text-align: center;
+      color: white;
+      font-size: 30px;
+      font-weight: bold;
+      border-radius: 50%;
+      -webkit-border-radius: 50%;
+      text-decoration: none;
+      transition: ease all 0.3s;
+      position: fixed;
+      right: 60px;
+      bottom:15px;
+    }
+    .act-btn:hover{background: blue}
+/* END transaksi melayang */
+
+/* plus minus field */
+#minus , #plus{
+    height:25px;
+    width:25px;
+ border:1px #FFF;
+    border-radius:8%;
+}
+#minus:hover{
+    background-color:red;
+    border:none;
+}
+#plus:hover{
+    background-color:green;
+    border:none;
+}
+#numberPlace {
+    margin-left:5px;
+    margin-right:5px;
+}
+#submit {
+    border:none;
+    height:25px;
+}
+#bottom{margin-top:90%;
+}
+/* END plus minus field */

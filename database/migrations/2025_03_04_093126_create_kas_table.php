@@ -1,0 +1,41 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+class CreateKasTable extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+    {
+        Schema::create('kas', function (Blueprint $table) {
+            $table->id();
+            $table->string('kode_pengguna');
+            $table->string('uang_kas');
+            $table->string('income');
+            $table->string('pemasukan');
+            $table->string('pengeluaran');
+            $table->string('total');
+            $table->string('uang_real_tunai');
+            $table->string('uang_real_non_tunai');
+            $table->string('uang_sisa')->nullable();
+            $table->text('keterangan_uang_sisa')->nullable();
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        Schema::dropIfExists('kas');
+    }
+}
